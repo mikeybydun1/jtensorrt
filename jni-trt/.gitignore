@@ -1,0 +1,10 @@
+.vscode/
+generated/
+OLD/
+*.class
+*.o
+*.so
+*.plan
+*.onnx
+trt_c_api
+jtensorrt.jar

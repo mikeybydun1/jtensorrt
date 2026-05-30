@@ -1,0 +1,3 @@
+* TRTRun.cpp/java: Make max input3d shape / batch size configurable from java instead of hard coded
+  to 32. Consider making output tensor dim3 configurable also, or making both configurable from ENV.
+
