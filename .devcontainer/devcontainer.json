@@ -1,0 +1,25 @@
+{
+    "name": "TensorRT-C++",
+    "build": {
+      "dockerfile": "Dockerfile",
+      "context": "."                // keep or set as needed
+    },
+    "runArgs": ["--gpus=all"],      // <-- this is the key line
+    "containerEnv": {
+      "NVIDIA_VISIBLE_DEVICES": "all",
+      "NVIDIA_DRIVER_CAPABILITIES": "compute,utility"
+    },
+    "customizations": {
+      "vscode": {
+        "extensions": [
+          "ms-vscode.cpptools",
+          "github.copilot-chat",
+          "vscjava.vscode-java-pack"
+        ]
+      }
+    },
+    "hostRequirements": {
+      "gpu": true
+    }
+  }
+  
